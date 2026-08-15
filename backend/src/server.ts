@@ -6,7 +6,7 @@ dns.setServers([
 ]);
 
 
-import { createApp } from "./app";
+import { createApp } from "@/app";
 import { env } from "@/config/env";
 import { connectDatabase } from "@/config/database";
 import { logger } from "@/utils/logger";
